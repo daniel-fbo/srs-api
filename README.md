@@ -2,7 +2,7 @@
 
 API REST de **repetição espaçada** (*spaced repetition*): baralhos, cartões e revisões agendadas por algoritmos como **FSRS** e **SM-2**, no estilo de aplicativos de flashcards.
 
-> 🚧 Em fase inicial: por enquanto o repositório contém apenas a estrutura planejada.
+
 
 ## Funcionalidades previstas
 
